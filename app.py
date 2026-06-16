@@ -1,5 +1,5 @@
 import streamlit as st
-
+st.image("IMG_4917_Original.jpeg")
 # Tiêu đề ứng dụng
 st.title("💰 app tính tiền gửi tiết kiệm_đề tài 4_nguyễn lâm phương thy 2521003236")
 
